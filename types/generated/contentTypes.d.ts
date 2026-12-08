@@ -373,7 +373,7 @@ export interface ApiAboutAbout extends Struct.SingleTypeSchema {
   collectionName: 'abouts';
   info: {
     description: '';
-    displayName: 'About';
+    displayName: '\u00C0 propos';
     pluralName: 'abouts';
     singularName: 'about';
   };
@@ -450,7 +450,7 @@ export interface ApiActuActu extends Struct.CollectionTypeSchema {
   collectionName: 'actus';
   info: {
     description: '';
-    displayName: 'Actu';
+    displayName: 'Actualit\u00E9s';
     pluralName: 'actus';
     singularName: 'actu';
   };
@@ -546,7 +546,7 @@ export interface ApiCategoryCategory extends Struct.CollectionTypeSchema {
   collectionName: 'categories';
   info: {
     description: '';
-    displayName: 'Category';
+    displayName: 'Cat\u00E9gorie';
     pluralName: 'categories';
     singularName: 'category';
   };
@@ -621,7 +621,7 @@ export interface ApiPaintingPainting extends Struct.CollectionTypeSchema {
   collectionName: 'paintings';
   info: {
     description: '';
-    displayName: 'Painting';
+    displayName: 'Peint';
     pluralName: 'paintings';
     singularName: 'painting';
   };
@@ -714,7 +714,7 @@ export interface ApiPoetryPoetry extends Struct.CollectionTypeSchema {
   collectionName: 'poetries';
   info: {
     description: '';
-    displayName: 'Poetry';
+    displayName: '\u00C9crit';
     pluralName: 'poetries';
     singularName: 'poetry';
   };
@@ -806,7 +806,7 @@ export interface ApiVitrailVitrail extends Struct.CollectionTypeSchema {
   collectionName: 'vitrails';
   info: {
     description: '';
-    displayName: 'Vitrail';
+    displayName: 'Vitraille';
     pluralName: 'vitrails';
     singularName: 'vitrail';
   };
@@ -899,7 +899,7 @@ export interface ApiVolumeVolume extends Struct.CollectionTypeSchema {
   collectionName: 'volumes';
   info: {
     description: '';
-    displayName: 'Volume';
+    displayName: 'Noue';
     pluralName: 'volumes';
     singularName: 'volume';
   };
@@ -990,7 +990,7 @@ export interface ApiWeavingWeaving extends Struct.CollectionTypeSchema {
   collectionName: 'weavings';
   info: {
     description: '';
-    displayName: 'Weaving';
+    displayName: 'Tisse';
     pluralName: 'weavings';
     singularName: 'weaving';
   };
